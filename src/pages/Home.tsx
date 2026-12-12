@@ -333,14 +333,14 @@ const Home: React.FC = () => {
                   month: "JAN",
                   location: "STATHE, UTRECHT",
                   time: "20:00"
-                }
+                },
                             {
                   title: "STUKAFEST",
                   date: "25",
                   month: "FEB",
                   location: "TBD, UTRECHT",
                   time: "20:30"
-                }
+                },
                 {
                   title: "ALBUM RELEASE",
                   date: "4",
