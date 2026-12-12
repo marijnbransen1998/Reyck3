@@ -327,6 +327,20 @@ const Home: React.FC = () => {
             <div className="max-w-4xl mx-auto space-y-8">
 
               {[
+                            {
+                  title: "SINGLE RELEASE PARTY",
+                  date: "29",
+                  month: "JAN",
+                  location: "STATHE, UTRECHT",
+                  time: "20:00"
+                }
+                            {
+                  title: "STUKAFEST",
+                  date: "25",
+                  month: "FEB",
+                  location: "TBD, UTRECHT",
+                  time: "20:30"
+                }
                 {
                   title: "ALBUM RELEASE",
                   date: "4",
